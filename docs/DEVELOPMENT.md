@@ -127,7 +127,7 @@ Lazy load image when possible (typically for images "[below the fold](https://su
 SVG downloaded from the web or exported from Figma can be optimized, sometimes to great extent, with
 the following tools:
 
-- [SVGOMG](https://svgomg.net/): for quick optimization
+- [SVGOMG](https://jakearchibald.github.io/svgomg/): for quick optimization
 - [SVG Path Editor](https://yqnn.github.io/svg-path-editor/): for more advanced path editing
 - [picosvg](https://github.com/googlefonts/picosvg): fore more advanced optimization, for example to
   convert/simplify fill-rule strategy
